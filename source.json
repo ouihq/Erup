@@ -29,7 +29,18 @@
         "https://raw.githubusercontent.com/ouihq/Erup/main/docs/screenshots/alerts.png",
         "https://raw.githubusercontent.com/ouihq/Erup/main/docs/screenshots/backup.png"
       ],
-      "versions": [],
+      "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "20261230.1",
+          "date": "2026-12-30",
+          "localizedDescription": "Erup 2.0 is a fresh start for the project, with the same features and your data left as it is.\n\n- Long rides record with less work: the ride is no longer copied every second.\n- The diagnostics log no longer grows a little with every launch.\n- Continuing a ride after a short stop reads the earlier ride once instead of twice.\n- Smaller images, with identical pixels.",
+          "downloadURL": "https://github.com/ouihq/Erup/releases/download/v2.0.0/Erup.ipa",
+          "size": 1916623,
+          "sha256": "d4bb0c8aa5a27b5ba78e679bcd6fd7c0f486762e84473b4e52ae1e87c5b933f6",
+          "minOSVersion": "18.0"
+        }
+      ],
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups"
@@ -40,7 +51,12 @@
           "NSLocationWhenInUseUsageDescription": "Erup uses your location to keep the scooter connection running while the screen is off, and to record the route of your rides if you turn that on.",
           "NSMotionUsageDescription": "Erup measures road roughness, climbs and cornering with the phone's motion sensors and barometer during rides."
         }
-      }
+      },
+      "version": "2.0.0",
+      "versionDate": "2026-12-30",
+      "versionDescription": "Erup 2.0 is a fresh start for the project, with the same features and your data left as it is.\n\n- Long rides record with less work: the ride is no longer copied every second.\n- The diagnostics log no longer grows a little with every launch.\n- Continuing a ride after a short stop reads the earlier ride once instead of twice.\n- Smaller images, with identical pixels.",
+      "downloadURL": "https://github.com/ouihq/Erup/releases/download/v2.0.0/Erup.ipa",
+      "size": 1916623
     }
   ],
   "news": [],
